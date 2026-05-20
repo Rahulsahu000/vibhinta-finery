@@ -1,0 +1,30 @@
+# Large media files (in root — not needed in repo)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Word docs
+*.docx
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+
+# Secrets
+.env
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# Vercel
+.vercel/
+frontend/.vercel/
+
+# OS
+.DS_Store
+Thumbs.db

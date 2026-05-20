@@ -1,0 +1,969 @@
+
+VIBHINTA FINERY
+Luxury Indian Jewellery & Fashion Brand  |  Nagpur, Maharashtra
+CUSTOMER REQUIREMENTS SPECIFICATION
+3D Interactive E-Commerce Shopping Website
+
+
+
+Document Info
+
+
+Details
+
+
+Document ID
+
+
+VF-CRS-2026-001
+
+
+Version
+
+
+1.0
+
+
+Date
+
+
+May 18, 2026
+
+
+Status
+
+
+Approved
+
+
+Customer / Client
+
+
+Vibhinta Finery (Brand Owner)
+
+
+Business Type
+
+
+B2C E-Commerce — Indian Jewellery & Fashion
+
+
+Location
+
+
+Nagpur, Maharashtra, India
+
+
+Instagram
+
+
+@vibhinta.finery
+
+1. Executive Summary
+Vibhinta Finery is a growing luxury Indian jewellery and fashion accessories brand based in Nagpur, Maharashtra, active on Instagram (@vibhinta.finery). The brand sells traditional and contemporary Indian jewellery including necklaces, earrings, bangles, mangalsutra, jewellery sets, and bridal collections to women across India.
+
+The customer requires a world-class 3D Interactive E-Commerce Website to expand digital presence, enable direct online sales, and deliver a premium shopping experience that reflects the elegance and artistry of the brand.
+
+This CRS document captures all business goals, customer expectations, feature requirements, content needs, and success criteria for the project as articulated by the brand owner.
+
+2. Business Background & Brand Identity
+2.1 About Vibhinta Finery
+
+
+
+Attribute
+
+
+Details
+
+
+Brand Name
+
+
+Vibhinta Finery
+
+
+Instagram Handle
+
+
+@vibhinta.finery
+
+
+Brand Meaning
+
+
+Vibhinta (विभिंता) — Unique, Distinctive, Exceptional
+
+
+Founded
+
+
+Active on Instagram — Nagpur-based jewellery brand
+
+
+Location
+
+
+Nagpur, Maharashtra, India
+
+
+Business Model
+
+
+Direct-to-Consumer (D2C) — Online Sales
+
+
+Current Channel
+
+
+Instagram — Product showcase and DM-based orders
+
+
+Target Expansion
+
+
+Full E-Commerce Website with 3D product visualisation
+
+
+Shipping
+
+
+Pan-India with courier partner integration
+
+
+Price Positioning
+
+
+Affordable Luxury — Rs. 99 to Rs. 8,999
+
+2.2 Brand Voice & Aesthetic
+Tone: Luxurious, feminine, traditional yet contemporary
+Visual Identity: Gold tones, deep jewel colours (maroon, emerald, navy), floral motifs
+Typography: Elegant serif display fonts paired with clean body text
+Photography: High-quality product images with model-wearing shots
+Audience: Indian women aged 18–50, traditional and fashion-conscious
+
+3. Customer Goals & Business Objectives
+3.1 Primary Business Goals
+
+
+
+Goal ID
+
+
+Business Goal
+
+
+Success Metric
+
+
+BG-01
+
+
+Launch a professional e-commerce website for Vibhinta Finery
+
+
+Website live within 60 days
+
+
+BG-02
+
+
+Enable 24/7 online product browsing and purchasing
+
+
+100% uptime e-commerce functionality
+
+
+BG-03
+
+
+Eliminate DM-based manual ordering process from Instagram
+
+
+Zero manual order processing for online orders
+
+
+BG-04
+
+
+Showcase products with 3D interactive visuals to drive higher engagement
+
+
+Reduce cart abandonment by 30%
+
+
+BG-05
+
+
+Expand customer reach from Nagpur to all of India
+
+
+Pan-India orders within 3 months of launch
+
+
+BG-06
+
+
+Build brand credibility and trust through professional digital presence
+
+
+4+ star customer ratings average
+
+
+BG-07
+
+
+Increase average order value through upselling and product bundles
+
+
+AOV target: Rs. 1,200+
+
+
+BG-08
+
+
+Capture customer data for WhatsApp and email marketing
+
+
+10,000+ registered users in Year 1
+
+3.2 Customer Pain Points (Current State)
+Orders are managed manually via Instagram DMs — prone to errors and delays
+No online payment integration — customers pay via UPI with manual confirmation
+Customers cannot browse the full product catalogue easily
+No order tracking or automated notifications
+No wishlist or saved products feature for repeat buyers
+Limited product information (material, dimensions, care instructions) on Instagram
+No customer review or rating system to build social proof
+
+4. Customer-Stated Feature Requirements
+4.1 Must-Have Features (Priority 1)
+
+
+
+CR ID
+
+
+Customer Requirement
+
+
+Rationale
+
+
+CR-001
+
+
+Beautiful homepage with brand hero banner, featured products, and new arrivals
+
+
+First impression must reflect premium brand quality
+
+
+CR-002
+
+
+Complete product catalogue with 12+ categories and all current products listed
+
+
+Full inventory must be browsable online
+
+
+CR-003
+
+
+3D interactive product cards — flip, spin, zoom, parallax tilt effects
+
+
+Differentiator; creates 'wow factor' for customers
+
+
+CR-004
+
+
+Shopping cart with coupon codes, GST breakdown, and price summary
+
+
+Standard e-commerce expectation
+
+
+CR-005
+
+
+Razorpay payment gateway (UPI, Cards, Net Banking, COD)
+
+
+Customers prefer UPI and COD for Indian market
+
+
+CR-006
+
+
+Order confirmation via WhatsApp message and Email
+
+
+WhatsApp is primary communication channel in India
+
+
+CR-007
+
+
+Order tracking page with real-time shipment status
+
+
+Reduces customer anxiety and support queries
+
+
+CR-008
+
+
+Admin panel to add/edit/remove products and manage orders
+
+
+Brand owner manages inventory independently
+
+
+CR-009
+
+
+Mobile-first responsive design — must work perfectly on smartphones
+
+
+70%+ traffic expected from mobile
+
+
+CR-010
+
+
+WhatsApp chat button for customer support
+
+
+Preferred support channel for Indian customers
+
+4.2 Should-Have Features (Priority 2)
+
+
+
+CR ID
+
+
+Customer Requirement
+
+
+Rationale
+
+
+CR-011
+
+
+User accounts with order history, wishlist, and saved addresses
+
+
+Encourages repeat purchases
+
+
+CR-012
+
+
+Product reviews and star ratings from verified buyers
+
+
+Builds trust and social proof
+
+
+CR-013
+
+
+Instagram feed integration showing latest posts on homepage
+
+
+Connects social media to website
+
+
+CR-014
+
+
+Bridal special collection page with curated sets
+
+
+High-value segment; bridal jewellery is premium
+
+
+CR-015
+
+
+Email marketing integration (welcome email, abandoned cart reminder)
+
+
+Recover lost sales automatically
+
+
+CR-016
+
+
+Coupon code system for festival offers (Diwali, Navratri, etc.)
+
+
+Drive seasonal sales
+
+
+CR-017
+
+
+Product care guide page
+
+
+Reduces customer complaints about jewellery quality
+
+
+CR-018
+
+
+Size guide for bangles (Indian standard sizing)
+
+
+Reduces returns from wrong size orders
+
+4.3 Nice-to-Have Features (Priority 3)
+
+
+
+CR ID
+
+
+Customer Requirement
+
+
+Rationale
+
+
+CR-019
+
+
+Virtual try-on using AR for earrings and necklaces (camera-based)
+
+
+Future differentiator
+
+
+CR-020
+
+
+Hindi language option for website
+
+
+Expand reach to non-English customers
+
+
+CR-021
+
+
+Loyalty points / rewards programme
+
+
+Increase customer lifetime value
+
+
+CR-022
+
+
+Refer-a-friend programme with discount reward
+
+
+Organic customer acquisition
+
+
+CR-023
+
+
+Live chat with admin for custom order enquiries
+
+
+Custom jewellery orders are high-value
+
+
+CR-024
+
+
+Blog section (jewellery care tips, styling guides, trend articles)
+
+
+SEO and content marketing
+
+5. Design & Brand Requirements
+5.1 Visual Design Specifications
+
+
+
+Design Element
+
+
+Customer Requirement
+
+
+Primary Colour
+
+
+Gold / Antique Gold (#C9A84C, #B8860B)
+
+
+Secondary Colour
+
+
+Deep Maroon / Burgundy (#5C1A1A)
+
+
+Background
+
+
+Rich Cream / Ivory (#FAF6EE) for body; Deep Black (#0D0A05) for hero
+
+
+Accent Colours
+
+
+Emerald Green, Deep Navy, Rose Gold
+
+
+Display Font
+
+
+Cormorant Garamond, Cinzel — elegant serif for headings
+
+
+Body Font
+
+
+Jost, Lato — clean and readable for product info
+
+
+Logo Placement
+
+
+Top-left in all pages; prominent in footer
+
+
+Photography Style
+
+
+White/cream background product shots + lifestyle model shots
+
+
+Overall Mood
+
+
+Luxury, traditional, feminine, celebratory
+
+5.2 Page Structure Requirements
+Navigation: Fixed top navbar with logo, category links, search, wishlist, cart, account
+Homepage: Full-width hero, marquee scrolling offers, category grid, featured products, Instagram feed, testimonials, footer
+Category Page: Sidebar filters + product grid (4-col desktop, 2-col mobile) with sort options
+Product Page: Image gallery with 360-degree view, 3D flip card, size guide, add to cart/wishlist, product details accordion, reviews, related products
+Cart: Slide-out drawer cart on mobile; full page cart on desktop
+Checkout: Single-page checkout with step indicator (Address → Shipping → Payment → Confirmation)
+Footer: Logo, quick links, categories, social media icons, payment badges, WhatsApp
+
+6. Content Requirements
+6.1 Content to be Provided by Customer
+
+
+
+Content Type
+
+
+Details
+
+
+Format Required
+
+
+Product Photos
+
+
+Min 4 photos per product (front, back, detail, model-wearing)
+
+
+JPG/PNG, min 1000x1000px
+
+
+Product Descriptions
+
+
+Name, material, dimensions, care instructions per product
+
+
+Excel spreadsheet
+
+
+Pricing
+
+
+MRP and selling price per SKU
+
+
+Excel spreadsheet
+
+
+Brand Logo
+
+
+High resolution logo for website and favicon
+
+
+SVG or PNG transparent
+
+
+Brand Story
+
+
+About Vibhinta Finery — founding story, vision, values
+
+
+Text (200-400 words)
+
+
+Contact Details
+
+
+Phone, WhatsApp, Email, Address, Business hours
+
+
+Text
+
+
+Social Media Links
+
+
+Instagram, Facebook, YouTube if available
+
+
+URLs
+
+
+Banner Images
+
+
+Hero banners for homepage and category pages
+
+
+JPG, min 1920x800px
+
+
+Testimonials
+
+
+Customer reviews with name, city, product purchased
+
+
+Text
+
+
+Coupon Codes
+
+
+Initial set of coupon codes with discount rules
+
+
+Excel spreadsheet
+
+6.2 Content to be Created by Development Team
+SEO-optimised product descriptions (if customer provides basic info)
+Homepage section headings and promotional copy
+Placeholder product images during development
+Email templates (order confirmation, shipping, return confirmation)
+WhatsApp message templates for order notifications
+Terms & Conditions, Privacy Policy, Shipping Policy, Return Policy (standard)
+404 error page and maintenance page
+
+7. Technical & Integration Requirements
+7.1 Payment & Commerce
+Razorpay — UPI, Debit Card, Credit Card, Net Banking, Wallets, COD
+EMI option via Razorpay for orders above Rs. 3,000
+Automatic GST calculation (18% on applicable products)
+GST-compliant invoice PDF generation per order
+Coupon code engine — percentage off, flat off, free shipping, first-order discount
+
+7.2 Shipping & Fulfilment
+Shiprocket API integration for multi-courier shipping (Delhivery, BlueDart, etc.)
+Auto-calculation of shipping charges by pincode and weight
+Free shipping threshold configurable by admin (e.g., orders above Rs. 999)
+Real-time order tracking on website using courier tracking number
+COD availability configurable by pincode
+
+7.3 Notifications
+WhatsApp Business API — Order placed, Shipped, Delivered, Return approved
+Email — Registration welcome, Order confirmation, Shipping update, Review request
+SMS — OTP for login, Order confirmation, Delivery notification
+
+7.4 Admin Panel Requirements
+Dashboard: Daily sales, orders count, revenue, top products, low stock alerts
+Product Management: Add/edit/delete products, bulk import via CSV
+Order Management: View, update status, print invoice, initiate return/refund
+Customer Management: View profiles, purchase history, contact via WhatsApp
+Inventory: Stock levels, low-stock alerts (configurable threshold)
+Reports: Sales by date, category, product; export to Excel/CSV
+Coupon Management: Create/edit/delete coupons with usage limits
+
+8. Project Delivery Requirements
+8.1 Timeline Expectations
+
+
+
+Phase
+
+
+Deliverables
+
+
+Expected Duration
+
+
+Phase 1 — Design
+
+
+Wireframes, UI mockups (homepage, product, cart, checkout)
+
+
+1-2 weeks
+
+
+Phase 2 — Development
+
+
+Frontend + Backend + Admin Panel + Payment integration
+
+
+4-6 weeks
+
+
+Phase 3 — Content
+
+
+Product upload, SEO, testing, bug fixes
+
+
+1-2 weeks
+
+
+Phase 4 — Launch
+
+
+Domain setup, hosting, go-live, post-launch support
+
+
+1 week
+
+
+Total Estimated Time
+
+
+Full website delivery
+
+
+7-11 weeks
+
+8.2 Hosting & Domain Requirements
+Domain: www.vibhintafinery.com (or preferred domain by customer)
+SSL Certificate: HTTPS on all pages (included in hosting)
+Hosting: Cloud hosting with 99.9% uptime (AWS / DigitalOcean)
+Email Hosting: Brand email (info@vibhintafinery.com, orders@vibhintafinery.com)
+CDN: Cloudflare for fast image delivery across India
+
+8.3 Post-Launch Support Requirements
+3 months of free bug-fix support after launch
+Training for admin panel — product upload, order management
+Documentation for managing the website independently
+Monthly maintenance plan for ongoing updates (optional retainer)
+
+9. Acceptance Criteria
+9.1 Launch Readiness Checklist
+
+
+
+#
+
+
+Acceptance Criteria
+
+
+Verified By
+
+
+1
+
+
+All product categories and products uploaded with images and pricing
+
+
+Customer
+
+
+2
+
+
+Homepage, product pages, cart, checkout work correctly on mobile and desktop
+
+
+Dev Team + Customer
+
+
+3
+
+
+Razorpay payment processes successfully (test mode + live)
+
+
+Dev Team
+
+
+4
+
+
+Order confirmation WhatsApp and email sent automatically
+
+
+Customer
+
+
+5
+
+
+Order tracking page shows correct shipment status
+
+
+Dev Team
+
+
+6
+
+
+Admin panel — product add/edit, order status update works
+
+
+Customer
+
+
+7
+
+
+Page load time under 3 seconds on 4G mobile connection
+
+
+Dev Team
+
+
+8
+
+
+No broken links or 404 errors across the website
+
+
+Dev Team
+
+
+9
+
+
+GST invoice generated correctly for each order
+
+
+Customer + CA
+
+
+10
+
+
+Website displays correctly on iOS Safari and Android Chrome
+
+
+Dev Team
+
+9.2 Sign-Off & Approval
+
+
+
+Role
+
+
+Name
+
+
+Signature
+
+
+Date
+
+
+Brand Owner (Customer)
+
+
+Vibhinta Finery
+
+
+_______________
+
+
+___________
+
+
+Project Manager
+
+
+
+
+
+_______________
+
+
+___________
+
+
+Lead Developer
+
+
+
+
+
+_______________
+
+
+___________
+
+
+QA / Testing Lead
+
+
+
+
+
+_______________
+
+
+___________
+
+Appendix: Version History
+
+
+
+Version
+
+
+Date
+
+
+Author
+
+
+Changes
+
+
+1.0
+
+
+May 18, 2026
+
+
+Project Team
+
+
+Initial CRS — Complete Draft
